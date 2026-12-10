@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apex Udvar — többjátékos gyárudvar</title>
+<meta name="description" content="Apex Udvar: többjátékos, böngészős gyárudvar 2D-ben és 3D-ben, fegyverekkel és robothullámokkal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/game.css">
+<link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<main class="menu" id="menu">
+  <div class="menu-card">
+    <h1><b>APEX</b> UDVAR</h1>
+    <p class="menu-sub">Többjátékos gyárudvar. Aki most bent van, azt látod — sétálj, vezess, lőj, vagy védd meg az udvart a robotoktól.</p>
+    <form id="form" autocomplete="off">
+      <label for="name">Neved a játékban</label>
+      <input id="name" maxlength="16" required placeholder="pl. Tomi" spellcheck="false">
+      <span class="menu-lbl">Színed</span>
+      <div class="menu-colors" id="colors" role="radiogroup" aria-label="Szín"></div>
+      <div class="menu-btns">
+        <button type="submit" class="go3d" data-mode="3d">🧊 Belépés — 3D udvar<small>lövöldözős, fegyverekkel</small></button>
+        <button type="submit" class="go2d" data-mode="2d">🏭 2D udvar<small>felülnézet, gyengébb gépre</small></button>
+      </div>
+    </form>
+    <p class="menu-foot">Nincs regisztráció: a neved és a színed csak ebben a böngészőben marad meg. <span id="netInfo"></span></p>
+  </div>
+</main>
+<noscript><p style="color:#fff;text-align:center;padding:40px">A játékhoz JavaScript kell.</p></noscript>
+<!-- a 3D udvar Three.js kiegészítőinek (utófeldolgozás, GLB-betöltő) feloldása -->
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

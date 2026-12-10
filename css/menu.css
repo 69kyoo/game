@@ -1,0 +1,25 @@
+/* Apex Udvar — nyitómenü */
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font:400 14px/1.5 "IBM Plex Sans",system-ui,sans-serif;color:#eef3ec;background:#0d1b16 radial-gradient(1200px 700px at 70% 20%,#1f3d2d 0%,#0d1b16 60%) fixed;overflow:hidden}
+.menu{min-height:100%;display:grid;place-items:center;padding:24px}
+.menu[hidden]{display:none}
+.menu-card{width:min(440px,100%);padding:30px 28px 22px;border-radius:16px;background:rgba(16,38,29,.78);backdrop-filter:blur(10px);box-shadow:0 30px 90px rgba(0,0,0,.55),inset 0 0 0 1px rgba(233,236,226,.12);animation:menuin .5s cubic-bezier(.2,.9,.3,1.15)}
+@keyframes menuin{from{opacity:0;transform:translateY(16px) scale(.97)}}
+.menu h1{font:700 34px "Chakra Petch",sans-serif;letter-spacing:.14em;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.menu h1 b{color:#ffd27a}
+.menu-sub{margin:6px 0 20px;opacity:.78}
+.menu label,.menu-lbl{display:block;font-weight:600;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;opacity:.75;margin-bottom:6px}
+.menu input{width:100%;height:44px;padding:0 14px;border-radius:10px;border:1px solid rgba(233,236,226,.2);background:rgba(5,20,15,.7);color:#fff;font:500 16px "IBM Plex Sans",sans-serif;margin-bottom:16px;outline:none;transition:border-color .2s}
+.menu input:focus{border-color:#ffd27a}
+.menu-colors{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.menu-colors button{width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,.15);background:var(--c);cursor:pointer;transition:transform .15s,border-color .15s}
+.menu-colors button:hover{transform:scale(1.12)}
+.menu-colors button[aria-checked="true"]{border-color:#fff;box-shadow:0 0 0 3px rgba(255,210,122,.6)}
+.menu-btns{display:grid;gap:10px}
+.menu-btns button{display:flex;flex-direction:column;align-items:center;gap:1px;padding:11px 16px;border:0;border-radius:12px;cursor:pointer;font:700 17px "Chakra Petch",sans-serif;transition:transform .15s,filter .15s}
+.menu-btns button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.menu-btns small{font:500 12px "IBM Plex Sans",sans-serif;opacity:.75}
+.go3d{background:linear-gradient(135deg,#5be37d,#ffd27a);color:#06140e}
+.go2d{background:rgba(233,236,226,.1);color:#eef3ec;box-shadow:inset 0 0 0 1px rgba(233,236,226,.2)}
+.menu-foot{margin-top:18px;font-size:12px;opacity:.6;text-align:center}
